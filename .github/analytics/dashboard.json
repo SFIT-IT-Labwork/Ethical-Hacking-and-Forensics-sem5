@@ -1,23 +1,15 @@
 {
   "repository": "SFIT-IT-Labwork/Ethical-Hacking-and-Forensics-sem5",
   "defaultBranch": "main",
-  "updatedAtUTC": "2026-12-31T09:49:39.863896+00:00",
-  "updatedAtIST": "2026-12-31 15:19:39 IST",
+  "updatedAtUTC": "2027-01-01T06:56:00.941931+00:00",
+  "updatedAtIST": "2027-01-01 12:26:00 IST",
   "trafficStatus": "success",
   "trafficMetrics": {
     "availableDaysCount": 5,
     "isWindowComplete": true,
-    "windowStartDate": "2026-12-25",
-    "windowEndDate": "2026-12-29",
+    "windowStartDate": "2026-12-26",
+    "windowEndDate": "2026-12-30",
     "last5DaysRecords": [
-      {
-        "date": "2026-12-25",
-        "clones": 35,
-        "uniqueCloners": 18,
-        "views": 0,
-        "uniqueVisitors": 0,
-        "status": "Recorded"
-      },
       {
         "date": "2026-12-26",
         "clones": 42,
@@ -49,33 +41,41 @@
         "views": 0,
         "uniqueVisitors": 0,
         "status": "Recorded"
+      },
+      {
+        "date": "2026-12-30",
+        "clones": 31,
+        "uniqueCloners": 16,
+        "views": 2,
+        "uniqueVisitors": 2,
+        "status": "Recorded"
       }
     ],
-    "last5DaysTotalClones": 186,
-    "last5DaysTotalViews": 1,
-    "last5DaysSumUniqueCloners": 94,
-    "last5DaysSumUniqueVisitors": 1,
-    "last5DaysAvgUniqueClonersPerDay": 18.8,
-    "last5DaysAvgUniqueVisitorsPerDay": 0.2,
+    "last5DaysTotalClones": 182,
+    "last5DaysTotalViews": 3,
+    "last5DaysSumUniqueCloners": 92,
+    "last5DaysSumUniqueVisitors": 3,
+    "last5DaysAvgUniqueClonersPerDay": 18.4,
+    "last5DaysAvgUniqueVisitorsPerDay": 0.6,
     "previous5DaysDates": [
-      "2026-12-20",
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
-    "previous5DaysTotalClones": 172,
-    "previous5DaysTotalViews": 7,
-    "cloneDifference": 14,
-    "viewDifference": -6,
-    "cloneGrowthPercent": 8.1,
-    "viewGrowthPercent": -85.7,
-    "recordedCumulativeClones": 1909,
-    "recordedCumulativeViews": 216,
-    "recordedCumulativeUniqueCloners": 1013,
-    "recordedCumulativeUniqueVisitors": 69,
+    "previous5DaysTotalClones": 166,
+    "previous5DaysTotalViews": 4,
+    "cloneDifference": 16,
+    "viewDifference": -1,
+    "cloneGrowthPercent": 9.6,
+    "viewGrowthPercent": -25.0,
+    "recordedCumulativeClones": 1940,
+    "recordedCumulativeViews": 218,
+    "recordedCumulativeUniqueCloners": 1029,
+    "recordedCumulativeUniqueVisitors": 71,
     "collectionStartedAt": "2026-10-24T05:47:48.494150+00:00",
-    "lastSuccessfulUpdate": "2026-12-31T09:49:39.863896+00:00"
+    "lastSuccessfulUpdate": "2027-01-01T06:56:00.941931+00:00"
   },
   "forksCount": 2,
   "supporters": [
